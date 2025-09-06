@@ -1,46 +1,118 @@
-# Getting Started with Create React App
+Here’s a professional and detailed `README.md` template for your **Roster Management App** based on the code you shared:
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+```markdown
+# Roster Management App
 
-## Available Scripts
+A React + Redux application to manage providers' schedules and view their availability. The app allows users to search for providers, filter by specialty or location, and view detailed daily time slots.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **Provider List**: Display unique providers with their profile picture and basic info.
+- **Provider Calendar**: View detailed time slots for each provider.
+- **Search & Filter**: Search providers by name, specialty, or location.
+- **Date Navigation**: Navigate through days of the week to check availability.
+- **Slot Status Legend**: Online, Offline, Online+Offline, Booked, and Blocked slots are visually displayed.
+- **Routing**: Navigate to individual provider calendars using React Router.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+---
 
-### `npm test`
+## Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Frontend**: React, TypeScript, Redux
+- **Routing**: React Router v6
+- **State Management**: Redux Toolkit (or Redux)
+- **Styling**: CSS (custom styles in `ProviderCard.css`)
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Folder Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+src/
+│
+├── components/
+│   ├── ProviderCard.tsx
+│   ├── CalendarView\.tsx
+│   └── ...
+│
+├── redux/
+│   ├── store.ts
+│   └── rosterSlice.ts
+│
+├── types/
+│   └── index.ts
+│
+├── App.tsx
+└── index.tsx
 
-### `npm run eject`
+````
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+---
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+1. Clone the repository:
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+```bash
+git clone https://github.com/yourusername/roster-management-app.git
+cd roster-management-app
+````
 
-## Learn More
+2. Install dependencies:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm install
+# or
+yarn install
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+3. Start the development server:
+
+```bash
+npm start
+# or
+yarn start
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the app in the browser.
+
+---
+
+## Usage
+
+1. **Home Page**: Displays a list of providers. Use the sidebar to filter or search providers.
+2. **View Calendar**: Click the "View Calendar" button on a provider card to see detailed time slots.
+3. **Header Buttons**:
+
+   * ☰ Menu (can navigate to a menu page if implemented)
+   * 📅 Calendar (navigates to the calendar view; can dynamically route to a provider)
+4. **Date Navigation**: Click on the date buttons to view provider availability for that day.
+5. **Legend**: Understand slot statuses (Online, Offline, Booked, Blocked, etc.).
+
+---
+
+## Scripts
+
+| Command         | Description                      |
+| --------------- | -------------------------------- |
+| `npm start`     | Runs the app in development mode |
+| `npm run build` | Builds the app for production    |
+| `npm test`      | Launches the test runner         |
+| `npm run lint`  | Lints the code                   |
+
+---
+
+## Contributing
+
+1. Fork the repository
+2. Create a branch (`git checkout -b feature-name`)
+3. Commit your changes (`git commit -m 'Add some feature'`)
+4. Push to the branch (`git push origin feature-name`)
+5. Open a Pull Request
+
+---
+
+---
